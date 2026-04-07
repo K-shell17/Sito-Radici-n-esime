@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codici Radici Complesse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Calcolo delle Radici n-Esime di un Numero Complesso</h1>
+        <p>Seleziona la versione del programma che vuoi esplorare o scaricare</p>
+    </header>
+
+    <div class="container">
+        <!-- Sezione Python -->
+        <div class="section">
+            <h2>Codice Python</h2>
+            <pre>
+def main():
+    #dichiaro le variabili
+    #a = numero reale; b= numero immaginario
+    a = 0.0
+    b = 0.0
+
+    print("Vuoi inserire i valori separati (1) o direttamente l'equazione a+bi (2)?")
+    #dichiaro la variabile scelta
+    scelta = int(input())
+            </pre>
+            <a class="button" href="codice_python.py" download>Scarica Python</a>
+        </div>
+
+        <!-- Sezione C++ -->
+        <div class="section">
+            <h2>Codice C++</h2>
+            <pre>
+int main() {
+    //dichiaro le variabili
+    //a = numero reale; b= numero immaginario
+    double a, b;
+    cout<< "Vuoi inserire i valori separati (1) o direttamente l'equazione a+bi (2)?"<<endl;
+    //dichiaro la variabile scelta
+    int scelta;
+    cin>>scelta;
+            </pre>
+            <a class="button" href="codice_cpp.cpp" download>Scarica C++</a>
+        </div>
+
+        <!-- Sezione EXE -->
+        <div class="section">
+            <h2>Eseguibile (EXE)</h2>
+            <p>File pronto da eseguire su Windows.</p>
+            <a class="button" href="programma.exe" download>Scarica EXE</a>
+        </div>
+    </div>
+</body>
+</html>
